@@ -1,0 +1,843 @@
+# MASTER BUILD PROMPT — LEARNLOOP
+## Build a Beautiful, Fully Interactive College Project Prototype
+
+Act as an expert React developer, UI/UX designer and frontend engineer.
+
+Build a complete, visually impressive, fully interactive prototype of **LEARNLOOP** directly in the current workspace.
+
+Do not just give me code snippets, suggestions or a design preview. Actually create the project, implement all pages, connect all interactions, and make the application runnable locally.
+
+**IMPORTANT: This is a college project demonstration prototype, NOT a production application.**
+
+I do not need a complicated backend, database infrastructure, real-time systems or enterprise-level functionality.
+
+I need a website where judges can click buttons, navigate between pages, book sessions, join study circles, spend credits, earn credits and see the interface update immediately.
+
+All functionality should use predefined demo data, simple JavaScript logic, basic arithmetic and browser localStorage.
+
+---
+
+# 1. PROJECT IDENTITY
+
+**Project name:** LEARNLOOP
+
+**Tagline:** Every student is both a learner and a teacher.
+
+**Primary SDG:** SDG 4 — Quality Education.
+
+**Secondary SDG:** SDG 8 — Decent Work and Economic Growth.
+
+### Project concept
+
+LEARNLOOP is a student-to-student peer-learning platform.
+
+Every student has different skills. One student might know Python, Java or Mathematics, while another student wants to learn those subjects.
+
+LEARNLOOP connects students so they can:
+- Teach skills they already know.
+- Learn skills from other students.
+- Book individual learning sessions.
+- Join predefined study circles.
+- Earn learning credits by teaching.
+- Spend learning credits to learn from others.
+
+The central idea is:
+
+**Teach what you know. Learn what you don't. Grow together.**
+
+The website should communicate this idea clearly to judges.
+
+# 2. TECHNOLOGY STACK
+
+Use a simple frontend-only architecture.
+
+- React
+- Vite
+- JavaScript
+- React Router
+- Tailwind CSS
+- Lucide React icons
+- localStorage for persistence
+
+### Absolutely do not use:
+
+- MongoDB
+- Mongoose
+- Express backend
+- Node.js REST API server
+- JWT authentication
+- Complex authentication systems
+- External databases
+- WebSockets
+- Third-party AI APIs
+- Payment gateways
+- Real video conferencing
+- Complex cloud infrastructure
+
+All data must be predefined in local JavaScript/JSON files.
+
+Use localStorage to save user interactions and updated values.
+
+The application must work locally without requiring database configuration or backend deployment.
+
+# 3. VISUAL DESIGN — EXTREMELY IMPORTANT
+
+The interface is one of the most important parts of this project.
+
+I want LEARNLOOP to look like a modern, professionally designed EdTech startup product.
+
+Do not make it look like a basic college assignment.
+
+### Design direction: Creative dark-mode startup UI
+
+Use:
+
+- Deep navy and charcoal backgrounds.
+- Vibrant purple, violet, electric blue and pink accents.
+- Beautiful gradient surfaces.
+- Subtle glowing effects.
+- Premium rounded cards.
+- Modern typography.
+- Beautiful student profile cards.
+- Attractive icons.
+- Smooth transitions.
+- Subtle hover animations.
+- Professional spacing.
+- Beautiful modals and popups.
+- Well-designed charts or simple visual statistics where useful.
+
+Use dark mode ONLY. Do not implement a light-mode toggle.
+
+The design should be visually rich but not cluttered.
+
+Avoid:
+- Generic Bootstrap-looking layouts.
+- Plain white dashboard templates.
+- Excessive gradients everywhere.
+- Oversized empty spaces.
+- Too many unnecessary animations.
+- Inconsistent card styles.
+- Unfinished-looking sections.
+
+Make the application responsive on desktop, tablet and mobile.
+
+# 4. LOGIN SCREEN — FIVE DEMO STUDENTS
+
+There is NO student registration system.
+
+Create a beautiful login screen displaying exactly five predefined student selection cards.
+
+The first screen judges see should contain:
+
+- LEARNLOOP logo.
+- Tagline.
+- Attractive welcome heading.
+- Five student cards.
+- Each student's avatar.
+- Name.
+- Short introduction.
+- Skills they can teach.
+- Skills they want to learn.
+- A clear Enter Dashboard button.
+
+Create five fictional students with different profiles and different data.
+
+Suggested demo students:
+
+1. Aanya Sharma — Python, Java, Data Structures.
+2. Rohan Mehta — Mathematics, C Programming.
+3. Meera Nair — UI/UX Design, Graphic Design.
+4. Arjun Rao — Web Development, JavaScript.
+5. Kabir Khan — Database Management, SQL.
+
+You may create suitable individual profiles and interests for them.
+
+### Login behaviour
+
+When a judge clicks a student card:
+
+- Enter that student's dashboard.
+- Display that student's name and avatar.
+- Display that student's individual credits.
+- Display their own skills.
+- Display their own upcoming sessions.
+- Display their own joined study circles.
+- Display their own activity.
+
+Each account must have separate data.
+
+Do not add account-switching functionality inside the dashboard.
+
+A logout option can return to the original student selection screen.
+
+# 5. MAIN APPLICATION LAYOUT
+
+Use a hybrid navigation layout.
+
+### Left sidebar
+
+Include:
+
+1. Dashboard
+2. Discover
+3. Sessions
+4. Study Circles
+5. Messages
+6. My Profile
+7. Logout
+
+### Top navigation
+
+Include:
+
+- LEARNLOOP branding.
+- Search field.
+- Notification bell.
+- Student avatar.
+- Student name.
+
+The main content area should be spacious and visually attractive.
+
+All navigation items must work.
+
+# 6. STUDENT DASHBOARD
+
+The dashboard should be balanced and visually impressive.
+
+It must show:
+
+### A. Welcome section
+
+Example:
+
+"Welcome back, Aanya!"
+
+"Ready to learn something new today?"
+
+Include a beautiful greeting and a small motivational message.
+
+### B. Credit balance
+
+Show the student's current learning credits in a prominent card.
+
+Example:
+
+120 Learning Credits
+
+Also show small indicators for:
+- Credits earned.
+- Credits spent.
+
+These values must update when the student performs actions.
+
+### C. Upcoming sessions
+
+Show a few predefined upcoming sessions.
+
+Each session card should display:
+
+- Skill or topic.
+- Other student's name.
+- Date.
+- Time.
+- Session type.
+- Status.
+
+Some sessions should already exist when the application starts.
+
+### D. Recommended peers
+
+Display predefined students who can teach the logged-in student's desired skills.
+
+Use simple matching logic based on predefined skills.
+
+No AI or complicated matching algorithms.
+
+### E. My skills
+
+Display:
+
+- Skills I can teach.
+- Skills I want to learn.
+
+### F. Study circles
+
+Show the number of circles joined and a few recommended groups.
+
+### G. Recent activity
+
+Display a small activity section with predefined and newly generated activities.
+
+Examples:
+- Joined Python Study Circle.
+- Booked a Java session.
+- Earned 20 learning credits.
+- Joined a Mathematics session.
+
+### IMPORTANT
+
+Preload enough information so the dashboard looks active immediately.
+
+Do not leave the dashboard empty when the judge logs in.
+
+# 7. CREDIT SYSTEM — MOST IMPORTANT FUNCTIONALITY
+
+This must work perfectly.
+
+Implement a simple learning credit system using JavaScript arithmetic.
+
+Use these fixed rules:
+
+**Teaching a completed session: +20 credits.**
+
+**Joining a paid learning session: -10 credits.**
+
+The amounts should be consistent throughout the application.
+
+### Teaching workflow
+
+When a student hosts a teaching session:
+
+1. Show a Start Teaching Session button.
+2. When clicked, simulate the session completion.
+3. Display a successful session completion popup.
+4. Add 20 credits to the student's balance.
+5. Update the dashboard immediately.
+6. Update recent activity.
+7. Display a notification.
+
+The same session must never reward credits twice.
+
+No real attendance verification or video calling is required.
+
+### Learning workflow
+
+When a student tries to join a learning session:
+
+1. Check their current credit balance.
+2. If they have at least 10 credits, allow them to join.
+3. Deduct 10 credits immediately.
+4. Update their dashboard.
+5. Show a successful confirmation popup.
+6. Add the session to their joined/upcoming sessions.
+7. Update recent activity.
+8. Display a notification.
+
+### Insufficient credits
+
+If the student has fewer than 10 credits, do not allow them to join.
+
+Display an attractive popup:
+
+"Not enough learning credits!"
+
+"Teach more, earn more credits!"
+
+Include a button that takes them to the Discover or teaching section.
+
+### Credit restrictions
+
+- Never allow a negative credit balance.
+- Never award credits twice for the same session.
+- Never deduct credits twice for the same joining action.
+- Always update the displayed balance immediately.
+- Persist credit changes in localStorage.
+
+Do not create a complicated transaction or financial system.
+
+This is simple arithmetic for a college demonstration.
+
+# 8. DISCOVER PAGE
+
+Create a complete discovery page.
+
+It should contain:
+
+- Search bar.
+- Skill categories.
+- Recommended students.
+- Students who can teach.
+- Students who want to learn.
+- Skill filters.
+- Student profile cards.
+
+Use predefined student data.
+
+Include skills such as:
+
+- Python
+- Java
+- C Programming
+- Data Structures
+- Mathematics
+- Web Development
+- JavaScript
+- UI/UX Design
+- Graphic Design
+- Database Management
+- SQL
+- Communication Skills
+
+### Matching
+
+Implement simple matching.
+
+If a student wants to learn Java, display students who have Java in their teaching skills.
+
+Provide:
+- Recommended matching cards.
+- Manual browsing.
+- View Profile buttons.
+- Book Session buttons.
+
+Every search and filter must work with the predefined data.
+
+No real AI matching is needed.
+
+# 9. SESSION BOOKING AND CALENDAR
+
+Create a functional sessions section.
+
+Display:
+- Upcoming sessions.
+- Available learning sessions.
+- Sessions the student is hosting.
+- Sessions the student has joined.
+- A calendar-style view.
+
+Preload several realistic upcoming sessions.
+
+### Book Session button
+
+When a student clicks Book Session:
+
+1. Open a booking modal.
+2. Display the tutor's name.
+3. Display the selected skill.
+4. Allow the student to select a date.
+5. Allow the student to select a time.
+6. Provide a Confirm Booking button.
+7. Check the credit balance.
+8. If sufficient, deduct the required 10 credits.
+9. Add the booking to the student's calendar.
+10. Show a success popup.
+
+If insufficient credits, show:
+
+"Teach more, earn more credits!"
+
+### Other session actions
+
+Allow students to:
+- View session details.
+- Join available learning sessions.
+- Start teaching sessions.
+- Cancel their own upcoming bookings.
+
+When a booking is cancelled, update its status and calendar immediately.
+
+Use predefined session records and simple local JavaScript operations.
+
+Do not build a complex request-acceptance system.
+
+# 10. STUDY CIRCLES
+
+Create a beautiful Study Circles page.
+
+IMPORTANT:
+
+Only predefined study circles are required.
+
+Students must NOT be able to create new groups.
+
+Create around five predefined groups:
+
+1. Data Structures & Algorithms.
+2. Java Programming Club.
+3. Web Development Beginners.
+4. Mathematics Study Circle.
+5. Database Fundamentals.
+
+Each group card should display:
+
+- Group name.
+- Topic.
+- Short description.
+- Group avatar or visual.
+- Predefined member avatars.
+- Number of members.
+- Next scheduled session.
+- Join button.
+
+### Join button functionality
+
+When the student clicks Join:
+
+- Add that student to the selected group's membership list.
+- Change the button to Joined.
+- Update the joined circles count.
+- Show a success notification.
+- Display the group's upcoming session in the student's dashboard or calendar.
+
+Joining a study circle is FREE.
+
+Do not deduct credits for joining a study circle.
+
+Prevent duplicate membership.
+
+Only add the currently logged-in student to the existing predefined group data.
+
+Do not create a complex group chat or group-management system.
+
+# 11. STUDENT PROFILES
+
+Create individual profile pages for all five students.
+
+Each profile should contain:
+
+- Avatar.
+- Name.
+- Short biography.
+- Interests.
+- Skills they can teach.
+- Skills they want to learn.
+- Average star rating.
+- Basic student information.
+
+Keep profiles simple and attractive.
+
+Allow students to add or edit their own skills using predefined options and custom skill entries where practical.
+
+Do not implement:
+- Verified credentials.
+- Complicated proficiency systems.
+- Career portfolios.
+- Achievement systems.
+- Followers.
+- Social media feeds.
+
+# 12. STAR RATINGS
+
+Include simple star ratings.
+
+Display predefined ratings on student profile cards.
+
+Allow a student to select a 1–5 star rating after a completed demo session.
+
+Update the displayed rating if appropriate.
+
+Use stars only.
+
+Do not implement long written reviews or complicated review moderation.
+
+# 13. NOTIFICATIONS
+
+Create a simple notification system.
+
+Include:
+- Notification bell.
+- Unread notification count.
+- Dropdown notification panel.
+- Simple success toast messages.
+
+Generate notifications when:
+
+- A session is booked.
+- A student joins a session.
+- A student joins a study circle.
+- Credits are earned.
+- Credits are spent.
+- A session is completed.
+- A booking is cancelled.
+
+Use simple local JavaScript state and localStorage.
+
+No real push notifications are required.
+
+# 14. BASIC MESSAGING
+
+Include a simple demo messaging page.
+
+Use a few predefined conversations between the five students.
+
+Allow the logged-in student to:
+
+- View existing conversations.
+- Open a conversation.
+- See predefined messages.
+- Send a simple text message.
+
+New messages should appear immediately and persist in localStorage.
+
+No real-time communication, online status system or external messaging service is required.
+
+# 15. WHAT NOT TO BUILD
+
+This section is extremely important.
+
+Do not waste time building features outside the college-project prototype scope.
+
+Explicitly exclude:
+
+- Admin dashboard.
+- Student registration.
+- Real backend authentication.
+- MongoDB.
+- Express APIs.
+- Database infrastructure.
+- JWT.
+- Password hashing.
+- Skill verification.
+- Complex automatic matching.
+- AI recommendations.
+- Video calls.
+- Real-time communication.
+- Group creation.
+- Group administration.
+- Complex study-circle management.
+- Learning progress assessment systems.
+- Progress analytics.
+- Achievements.
+- Badges.
+- Leaderboards.
+- Separate learning history page.
+- Separate learning credits page.
+- Payment gateways.
+- Financial transactions.
+- Real email notifications.
+- Complex scheduling automation.
+- Production deployment infrastructure.
+
+Do not invent additional modules just to make the project bigger.
+
+Focus on the features explicitly requested above.
+
+# 16. PRELOADED DEMO DATA
+
+This application must look populated immediately.
+
+Create predefined data for:
+
+- Five fictional students.
+- Individual student profiles.
+- Individual credit balances.
+- Skills they can teach.
+- Skills they want to learn.
+- Several upcoming sessions.
+- Some already completed sessions.
+- Several predefined study circles.
+- Group members.
+- Scheduled group sessions.
+- Default star ratings.
+- Sample notifications.
+- Sample conversations.
+- Recent activity.
+
+Each student must have different data.
+
+Do not show identical dashboards for all five accounts.
+
+All seeded content must be clearly understood as fictional demonstration data.
+
+# 17. LOCALSTORAGE AND DATA MANAGEMENT
+
+Use predefined JavaScript/JSON data as the initial source.
+
+When the application starts:
+
+- Load predefined demo data.
+- Check localStorage for previously saved changes.
+- If saved data exists, restore it.
+- Otherwise, initialize from the predefined data.
+
+Persist:
+- Current student session.
+- Credit balances.
+- Bookings.
+- Joined study circles.
+- Completed teaching sessions.
+- Joined learning sessions.
+- Notifications.
+- Messages.
+- Profile skill changes.
+- Star ratings.
+
+Use a consistent storage structure and avoid overwriting saved changes during navigation or refresh.
+
+Prevent duplicate actions and duplicate credit updates.
+
+Provide a simple, clearly labeled Reset Demo Data option if practical, with a confirmation popup.
+
+# 18. POPUPS, MODALS AND FEEDBACK
+
+Every important button must do something meaningful.
+
+Do not leave decorative buttons that do nothing.
+
+Use attractive:
+- Confirmation modals.
+- Success popups.
+- Error popups.
+- Toast notifications.
+- Booking dialogs.
+- Insufficient credit dialogs.
+
+Examples:
+
+"Session booked successfully!"
+
+"You joined the Java Programming Club!"
+
+"20 credits earned!"
+
+"10 credits deducted!"
+
+"Not enough credits. Teach more, earn more credits!"
+
+"Session completed successfully!"
+
+Use smooth animations and polished styling.
+
+# 19. CODE ORGANIZATION
+
+Keep the application modular.
+
+Suggested project structure:
+
+learnloop/
+  public/
+  src/
+    assets/
+    components/
+      Sidebar.jsx
+      Topbar.jsx
+      StudentCard.jsx
+      SessionCard.jsx
+      StudyCircleCard.jsx
+      CreditCard.jsx
+      NotificationPanel.jsx
+      Modal.jsx
+      Toast.jsx
+    data/
+      students.js
+      sessions.js
+      studyCircles.js
+      messages.js
+    pages/
+      Login.jsx
+      Dashboard.jsx
+      Discover.jsx
+      Sessions.jsx
+      StudyCircles.jsx
+      Messages.jsx
+      Profile.jsx
+    context/
+      AppContext.jsx
+    hooks/
+    utils/
+      storage.js
+      credits.js
+      matching.js
+    App.jsx
+    main.jsx
+    index.css
+  package.json
+  vite.config.js
+  README.md
+
+Adapt the structure where necessary.
+
+Keep components reusable and code easy to understand.
+
+# 20. QUALITY CHECKING
+
+Do not stop after generating the interface.
+
+Run the application and test it.
+
+Check the following:
+
+1. The login screen displays exactly five demo students.
+2. Every student enters their own dashboard.
+3. Each student has different credits and information.
+4. Navigation works.
+5. Search works.
+6. Filters work.
+7. Profile pages work.
+8. Session booking works.
+9. Booked sessions appear in the calendar.
+10. Joining a learning session deducts exactly 10 credits.
+11. Insufficient credits display the correct popup.
+12. Hosting/completing a teaching session adds exactly 20 credits.
+13. Duplicate rewards are prevented.
+14. Study circle joining works.
+15. Study circle joining is free.
+16. Joined status updates immediately.
+17. Group sessions appear in the dashboard.
+18. Notifications appear correctly.
+19. Messages can be sent.
+20. Star ratings work.
+21. Cancellation works.
+22. localStorage preserves changes after refreshing.
+23. No button is left non-functional.
+24. No console errors or broken routes.
+25. Responsive layouts work.
+
+Fix any errors discovered.
+
+Do not claim a feature works unless you actually test it.
+
+# 21. FINAL EXECUTION INSTRUCTIONS
+
+Start by inspecting the current workspace.
+
+Then:
+
+1. Set up React and Vite if needed.
+2. Create the complete project structure.
+3. Build the dark creative design system.
+4. Build the five-student login screen.
+5. Build the dashboard.
+6. Implement all pages.
+7. Add predefined data.
+8. Connect all buttons and interactions.
+9. Implement the credit calculations.
+10. Implement localStorage persistence.
+11. Add modals, notifications and animations.
+12. Run the application.
+13. Test all major user interactions.
+14. Fix errors.
+15. Write a README with exact local startup instructions.
+
+Make reasonable decisions without repeatedly asking me questions.
+
+Do not stop at a static mockup.
+
+Do not overcomplicate the implementation.
+
+If something can be demonstrated using a predefined JavaScript object and a simple state update, do it that way.
+
+## FINAL GOAL
+
+Deliver a beautiful, polished, responsive, fully interactive LEARNLOOP prototype that I can run locally and demonstrate to college project judges.
+
+The judges should be able to:
+
+- Select one of five students.
+- Explore their dashboard.
+- Discover other students.
+- Book sessions.
+- Join learning sessions.
+- Spend credits.
+- Host teaching sessions.
+- Earn credits.
+- Join study circles.
+- See group sessions.
+- View profiles.
+- Give star ratings.
+- Send demo messages.
+- Receive notifications.
+
+Every important interaction should visibly work.
+
+**Remember: This is a frontend college-project prototype using predefined data and simple JavaScript operations. Prioritize excellent UI, working buttons, clear demonstrations and reliable local persistence over production-level complexity.**
